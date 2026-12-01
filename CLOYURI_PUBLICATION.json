@@ -1,0 +1,1203 @@
+{
+  "path": "vendor/xiaomi/vibrator",
+  "repository": "cloyuri_android_vendor_xiaomi_vibrator",
+  "source_revision": "6ea174bcdb39e46236a9c1a2aa5098e5ce5fc4dc",
+  "history": "current source snapshot; upstream ancestry is not included",
+  "excluded_files": [
+    {
+      "path": "proprietary/odm/bin/hw/vendor.xiaomi.hardware.vibratorfeature.service",
+      "git_blob": "0c7af3c2f9916706956552a7cc8d05aafcc9c760",
+      "size": 200848,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/0_click_P_RTP.bin",
+      "git_blob": "0412ff9d6d5962a488b8b089cc7872e0bcac2c1e",
+      "size": 381,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/101_offlineCountdown_P_RTP.bin",
+      "git_blob": "b0d947aa2c6a8888ce9d7e4de2f995be303ce7d0",
+      "size": 14879,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/102_sceneBombInjury_P_RTP.bin",
+      "git_blob": "4a3a1c596260225cbed5a26474a42c47bf52f179",
+      "size": 545,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/103_sceneBomb_P_RTP.bin",
+      "git_blob": "781d5368faee9b31fbf4b9a59ac284e7db99394b",
+      "size": 11177,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/104_doorOpen_P_RTP.bin",
+      "git_blob": "bfd1d2f3fd016d7620cfd1c472e63c68cd2660f2",
+      "size": 4255,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/106_sceneStep_P_RTP.bin",
+      "git_blob": "f48eb0ada021af6868e4dc7d39dcb04779b6e712",
+      "size": 1622,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/107_crawl_P_RTP.bin",
+      "git_blob": "6d7ce0df8e3fb47a979a143150cded3b07a11765",
+      "size": 18835,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/108_scopeOn_P_RTP.bin",
+      "git_blob": "772621d38883f8490caccdedf330768b88363566",
+      "size": 2955,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/109_scopeOff_P_RTP.bin",
+      "git_blob": "908816a9435dc0d8ecaecc67ec86dfb887153629",
+      "size": 3352,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/10_ringTone4_RTP.bin",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/110_magazineQuick_P_RTP.bin",
+      "git_blob": "5f71dd4b466c909f180113eedc708b28dac49cbc",
+      "size": 9918,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/111_grenade_P_RTP.bin",
+      "git_blob": "22f91f7d4b4bcdf45b37eb5d24e0664b01ffdcaf",
+      "size": 2322,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/112_sceneGetshot_P_RTP.bin",
+      "git_blob": "4d8bc9b6b6b3e6834b7bb3eedb618cc8807bf177",
+      "size": 928,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/113_grenadeExplosion_P_RTP.bin",
+      "git_blob": "8890489b10892f6d25c699e8cd189af8498273ca",
+      "size": 11072,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/114_punch_P_RTP.bin",
+      "git_blob": "4f55ebd9fffa8f05e46f5e6c942db28bfcf06710",
+      "size": 3948,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/115_pan_P_RTP.bin",
+      "git_blob": "78bcc98b9751f2492bf4d45755cbd484385d6473",
+      "size": 3628,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/116_bandage_P_RTP.bin",
+      "git_blob": "367c5d52d647ebb6374f4f7d9c519caff0ef4809",
+      "size": 7060,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/118_sceneJump_P_RTP.bin",
+      "git_blob": "d11a12e0cdda0e37ae708c0d45b66c8187096201",
+      "size": 1519,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/119_vehiclePlane_P_RTP.bin",
+      "git_blob": "2081ca827182bd0ebd6244c8aa6966f71fb85db6",
+      "size": 98104,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/11_ringTone4_RTP.bin",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/120_sceneOpenparachute_P_RTP.bin",
+      "git_blob": "a561a8c3e720b1627b8867be7d982c27cfef16b5",
+      "size": 23149,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/121_sceneCloseparachute_P_RTP.bin",
+      "git_blob": "138715732ce140bb347dcd1bd18b1cc9ba55faf0",
+      "size": 22332,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/122_vehicleCollision_P_RTP.bin",
+      "git_blob": "b72ea5a77c822b5989f49abdb317d721315a894d",
+      "size": 7381,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/123_vehicleBuggy_P_RTP.bin",
+      "git_blob": "2a1ec9c6fbbd32807b42734c92e1d222fe00a3b7",
+      "size": 86023,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/124_vehicleDacia_P_RTP.bin",
+      "git_blob": "08fa92fc4ca09e35b8922d4753f497ad5796e3d8",
+      "size": 110003,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/125_vehicleMoto_P_RTP.bin",
+      "git_blob": "89db7fdba30b25fc849291c94e83f8b59ea092d4",
+      "size": 102931,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/126_firearmsAkm_P_RTP.bin",
+      "git_blob": "ab5d0a0e6e18d654a527b1c315c64ecc1901cf17",
+      "size": 2395,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/127_firearmsM16a4_P_RTP.bin",
+      "git_blob": "01a0c8ec0cbbcd50c1d734d3be6fd5c9936b6e5a",
+      "size": 1681,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/128_firearmsAwm_P_RTP.bin",
+      "git_blob": "cbf2658695768b0dfc6bd1b1ef18f12319fea783",
+      "size": 39749,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/12_ringTone4_RTP.bin",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/130_firearmsMini14_P_RTP.bin",
+      "git_blob": "0994e4386010eeafbccbe460566ca998cd6f20c7",
+      "size": 2144,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/131_firearmsVss_P_RTP.bin",
+      "git_blob": "311794bbe3700c73a9e5d3d747e3b1b7c7448913",
+      "size": 868,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/132_firearmsQbz_P_RTP.bin",
+      "git_blob": "fc413f050c9f858e966815d7aa1aaf6ec8ef2245",
+      "size": 1835,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/133_firearmsUmp9_P_RTP.bin",
+      "git_blob": "219e08ec8dc681a62a6235935cccd415b77e8f33",
+      "size": 1349,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/134_firearmsDp28_P_RTP.bin",
+      "git_blob": "1785f863b5a2397dd5d57c16bf87f9cc291b7ea3",
+      "size": 1213,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/135_firearmsS1897_P_RTP.bin",
+      "git_blob": "403e791b4a3f3563ab5a8d981b78ec47632fa533",
+      "size": 16342,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/137_firearmsP18c_P_RTP.bin",
+      "git_blob": "1b5135b3bd16a699049478641d25f90d11f509a3",
+      "size": 852,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/13_ringTone4_RTP.bin",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/140_cfmKillOne_P_RTP.bin",
+      "git_blob": "f072c91cef35b7ad20f0b2ec420a2413a09d9773",
+      "size": 1977,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/141_cfmHeadshot_P_RTP.bin",
+      "git_blob": "28caf5086e3f04f38370c267a590de4eeae13a78",
+      "size": 3083,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/142_cfmMultiKill_P_RTP.bin",
+      "git_blob": "7172c8652c89d3cda30eb4f5274edd521209797f",
+      "size": 5164,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/143_cfmKillOneStrong_P_RTP.bin",
+      "git_blob": "f71e6d168bb5e2fcf2664073516b1a540e8edef2",
+      "size": 2077,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/144_cfmHeadshotStrong_P_RTP.bin",
+      "git_blob": "cd831500500be23242d6e31686a3c88f70d008b2",
+      "size": 3059,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/145_cfmMultiKillStrong_P_RTP.bin",
+      "git_blob": "b731a030cef8a1a31ae24f55af26d88cfd613ce1",
+      "size": 5142,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/146_cfmWeaponGrenadeExplode_P_RTP.bin",
+      "git_blob": "6288dd18336785c54cb245aa5e02a833bc3c3067",
+      "size": 5435,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/147_cfmWeaponGrenadeKillOne_P_RTP.bin",
+      "git_blob": "584ed5039f6ab961ef62da35496216046751bb71",
+      "size": 12798,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/148_cfmImpactFleshNormal_P_RTP.bin",
+      "git_blob": "67c5f564ba6ce9b7be0ac80c5b29e8a45b8c5361",
+      "size": 7480,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/149_cfmWeaponC4Installed_P_RTP.bin",
+      "git_blob": "a1ace3ac75c52932f82221ccf748c95314e64582",
+      "size": 2143,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/14_ringTone4_RTP.bin",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/150_cfmHeroAppear_P_RTP.bin",
+      "git_blob": "4a34ed0128fc8acd78ffa0902dd42a043d427cf7",
+      "size": 7160,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/151_cfmUIRewardOpenBox_P_RTP.bin",
+      "git_blob": "e8cf7fc7df6b43b1ec62b15d23d1caf5ac302618",
+      "size": 26601,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/152_cfmUIRewardTask_P_RTP.bin",
+      "git_blob": "b59f9b8a30d924f91f81455a98d318feb387e4d4",
+      "size": 16463,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/153_cfmWeaponBLTShoot_P_RTP.bin",
+      "git_blob": "6b4b76c18806ffd8bf87e57a1170f67aecb5a1a3",
+      "size": 9466,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/154_Atlantis_P_RTP.bin",
+      "git_blob": "af2e97f8e96917993c1667a292bf6c94b8d550b7",
+      "size": 252000,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/155_DigitalUniverse_P_RTP.bin",
+      "git_blob": "e79224766caded134a699edcb02d0df23d4f6881",
+      "size": 135530,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/156_Reveries_P_RTP.bin",
+      "git_blob": "51e3bc7d538d242b9f5a68da8373a2cd5e0feb21",
+      "size": 161131,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/157_fodMotionTriang_P_RTP.bin",
+      "git_blob": "e93aeda5ce1a794f51ebf1869a2eeb27ea43f3e8",
+      "size": 12423,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/158_fodMotionFlare_P_RTP.bin",
+      "git_blob": "d133517061770164c9f12a893485d20ad7d028ed",
+      "size": 14879,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/159_fodMotionRipple_P_RTP.bin",
+      "git_blob": "fb2a9f364275010cdacf3d484d0716d82c51061e",
+      "size": 14004,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/15_ringTone4_RTP.bin",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/160_fodMotionSpiral_P_RTP.bin",
+      "git_blob": "9c18e79cd7ec287ef4f995c6508ca675f8809e39",
+      "size": 17119,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/161_gameboxLaunch_P_RTP.bin",
+      "git_blob": "a137246ef5e2a81c97debd6561ed83009ed7d8cd",
+      "size": 55293,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/162_GestureBackPull_P_RTP.bin",
+      "git_blob": "ee2718490e3ca60edbf21cb72eeb98c71d7ff0ab",
+      "size": 735,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/163_GestureBackRelease_P_RTP.bin",
+      "git_blob": "689ad5ec535790aaa8a874670cf48e0f05fbf18a",
+      "size": 559,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/164_alert_P_RTP.bin",
+      "git_blob": "fa3b1de873ddd9ebc9605a43738291e8e43df978",
+      "size": 4089,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/165_feedbackNegativeLight_P_RTP.bin",
+      "git_blob": "47fc8cd390e544a3197155519ccab3f4abdb25b6",
+      "size": 2812,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/166_feedbackNeutral_P_RTP.bin",
+      "git_blob": "d5f4b39c448ccc666fd35d22a5fb025286ff17af",
+      "size": 344,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/167_feedbackPositive_P_RTP.bin",
+      "git_blob": "9ef0e8b9de5c13f036f9304459aa396dcea63e60",
+      "size": 3298,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/168_fingerprintRecord_P_RTP.bin",
+      "git_blob": "54490c26f3f8615b3c8927c4e46217d999a11806",
+      "size": 735,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/169_lockdown_P_RTP.bin",
+      "git_blob": "c466854adfd4ffd83d85523e40008b4cd71d5ea3",
+      "size": 1543,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/16_ringTone4_RTP.bin",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/170_slidingDamping_P_RTP.bin",
+      "git_blob": "b61e5cd12032af9bb1b7b98f4b1809e20896e48a",
+      "size": 4714,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/171_todoAlldone_P_RTP.bin",
+      "git_blob": "52f210eaa4f8621dfe1cd6e09fe42679b33e2f8c",
+      "size": 10664,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/172_uninstallAnimationIcon_P_RTP.bin",
+      "git_blob": "a497b308aba6fb04ad4667a877cd82440191ca7b",
+      "size": 5121,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/173_signalButtonHighlight_P_RTP.bin",
+      "git_blob": "9f580e52b77056e7c5269ce570d12b2dec41501f",
+      "size": 2381,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/174_signalButtonNegative_P_RTP.bin",
+      "git_blob": "227d3e82841edd42af8aa86037a844d29333d410",
+      "size": 3332,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/175_signalButton_P_RTP.bin",
+      "git_blob": "1e3a1d63da95d736e95cbe92ff0fe6c1101e4c23",
+      "size": 3530,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/176_signalClockHigh_P_RTP.bin",
+      "git_blob": "da3ff707bb2245c7604f99456132b3746f5fd920",
+      "size": 6487,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/177_signalClock_P_RTP.bin",
+      "git_blob": "a690adc2ce40a0a62a9834441223b1aafbef6ef4",
+      "size": 21483,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/178_signalClockUnit_P_RTP.bin",
+      "git_blob": "a33840c7e50f1a50929ded282fb661982bfea336",
+      "size": 293,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/179_signalInputbox_P_RTP.bin",
+      "git_blob": "df76472738e86edc4fdf4b7c69736e800a7f200c",
+      "size": 7922,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/17_ringTone4_RTP.bin",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/180_signalKeyHigh_P_RTP.bin",
+      "git_blob": "1e3a1d63da95d736e95cbe92ff0fe6c1101e4c23",
+      "size": 3530,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/181_signalKeyUnit_P_RTP.bin",
+      "git_blob": "f2980f3e93367e4560c60120da5cc1e649721a84",
+      "size": 312,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/182_signalListHighlight_P_RTP.bin",
+      "git_blob": "5006c34a7be6bc412d5460d4b426624e512f65b0",
+      "size": 3984,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/183_signalList_P_RTP.bin",
+      "git_blob": "fcc70d07af75f20c40830634c7d95b75fe7a3c7d",
+      "size": 288,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/184_signalPicker_P_RTP.bin",
+      "git_blob": "61a224046d7a76f3c83de87abcc98c6a9e4819a8",
+      "size": 7435,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/185_signalPopup_P_RTP.bin",
+      "git_blob": "4ff1d63a8a99b88fe7a08cdafc93f3efa0d11b6a",
+      "size": 4022,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/186_signalSeekbar_P_RTP.bin",
+      "git_blob": "ffb5487624580715f0edf8a1b4c6d17eb72af469",
+      "size": 5424,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/187_signalSwitch_P_RTP.bin",
+      "git_blob": "2a71ec262af4035e00ce76f3fea64f620dd05b73",
+      "size": 2079,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/188_signalTab_P_RTP.bin",
+      "git_blob": "9f5666d4954186035e0819f8164945369eb37b3e",
+      "size": 602,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/189_signalText_P_RTP.bin",
+      "git_blob": "f561d374f7ee385b681bc2dfa3e9e66382141e2d",
+      "size": 2290,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/18_ringTone4_RTP.bin",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/190_signalTransitionLight_P_RTP.bin",
+      "git_blob": "667cce4704cc256e48806ef97baef0799ae76e7e",
+      "size": 5112,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/191_signalTransition_P_RTP.bin",
+      "git_blob": "1f945986fae254775f5b7381fe6b534cafbc62ef",
+      "size": 12240,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/192_hapticsVideo_RTP.bin",
+      "git_blob": "20854a69e3a6c1ca8fba5b689ad1ef9f54620fd9",
+      "size": 973212,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/19_ringTone4_RTP.bin",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/1_doubelClick_P_RTP.bin",
+      "git_blob": "5654f5fb845180efc14d81dbbc4c6f61eebc32ec",
+      "size": 443,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/201_BoundaryBounce_RTP.bin",
+      "git_blob": "fa3108b8189ec2c03bf166c75ed54c56d8fa59c2",
+      "size": 254,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/202_BoundaryBottom_RTP.bin",
+      "git_blob": "2cdf27113989905f0873dc5bd9ea3686845f23fd",
+      "size": 623,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/203_BoundaryTop_RTP.bin",
+      "git_blob": "eeb552a14b694a8e520411da2853527d920cba0a",
+      "size": 567,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/204_SlideTag_RTP.bin",
+      "git_blob": "caad24b438e37e709b88623a0728052940f9d052",
+      "size": 3336,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/205_SuperPositive_RTP.bin",
+      "git_blob": "cfea4dbf81834b71de0c2356bef96565bfaef6c7",
+      "size": 10048,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/206_Positive_RTP.bin",
+      "git_blob": "c1dac76f58a25f4ee66fb47c487b296355fa90b4",
+      "size": 2305,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/207_Negative_RTP.bin",
+      "git_blob": "bcf66ec5d19983a3106f9befec0b22e192c417c0",
+      "size": 7627,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/208_Mute_RTP.bin",
+      "git_blob": "2d6b094ba728f6f7bef77980cc8026f8fd7f4163",
+      "size": 6372,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/209_ScreenLock_RTP.bin",
+      "git_blob": "0b3237f0c4b1062b39b4c11934c066defbf2cca8",
+      "size": 1662,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/20_ringTone4_RTP.bin",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/210_FingerprintUnlock_RTP.bin",
+      "git_blob": "ed7ca97ffc8fad34a9ddfe5d7e42edaaff0b60c7",
+      "size": 869,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/211_Charge_RTP.bin",
+      "git_blob": "daf67db8f9780eea8ff927909be8070d645761f7",
+      "size": 5776,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/212_NotificationCleanup_RTP.bin",
+      "git_blob": "75ca42d752c305efca5548eae54ca23165e072ac",
+      "size": 6480,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/213_ProcessCleanup_RTP.bin",
+      "git_blob": "985fd3e26517ca3c376916e955ab694ed230a3d0",
+      "size": 7158,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/214_APPUninstallation_RTP.bin",
+      "git_blob": "406520950aac1da6416eb6dc3d68505a9481ea29",
+      "size": 6351,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/215_GameBoxStartup_RTP.bin",
+      "git_blob": "7153ef46e8b2a2137a0a4918fc60d23cd0a7a698",
+      "size": 55915,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/216_EdittingMode_RTP.bin",
+      "git_blob": "4714c3f0cc2927d7a798ccc9835cc94b42fe44b3",
+      "size": 5942,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/217_CameraShutter_RTP.bin",
+      "git_blob": "36475ca1ead591624c5df10e5717561dd4ec503f",
+      "size": 2896,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/23_Candy_P_RTP.bin",
+      "git_blob": "b60dedc1a099df95fda247b12216289a0630e76a",
+      "size": 354482,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/24_Carousel_P_RTP.bin",
+      "git_blob": "8a9cf2f56ef8d705546ef7e6832f76aa2fa8298a",
+      "size": 968978,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/25_Celesta_P_RTP.bin",
+      "git_blob": "ad4e3875f69b6731beb67219442ba79507fd6368",
+      "size": 529441,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/26_Childhood_P_RTP.bin",
+      "git_blob": "959ae8b6443cdc5f8a17290a70a9e7d5c76c4034",
+      "size": 402244,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/27_Country_P_RTP.bin",
+      "git_blob": "948e63b5f4b8c93afdebefc53eef08e6a731670e",
+      "size": 363465,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/28_Cowboy_P_RTP.bin",
+      "git_blob": "82aba5c7f9e397f04e1cd52f99afc8bced062e86",
+      "size": 254224,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/2_tick_P_RTP.bin",
+      "git_blob": "2958119e49e2aa2297d5fce9f5710d6fd0452213",
+      "size": 304,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/30_Fairyland_P_RTP.bin",
+      "git_blob": "7d1804be5b5d601d12b104de967a231d9327dc52",
+      "size": 406269,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/31_Fantasy_P_RTP.bin",
+      "git_blob": "4bb5ca6e4b454b0a9eb194fa6c807c39fc3cc8e9",
+      "size": 384039,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/32_FieldTrip_P_RTP.bin",
+      "git_blob": "76b92ba100dd5d0e3f624f82a55f8448748d663b",
+      "size": 233760,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/33_Glee_P_RTP.bin",
+      "git_blob": "77ab67c1f2d85f9d7dd440b69de3c71b51163231",
+      "size": 346195,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/35_IceLatte_P_RTP.bin",
+      "git_blob": "dc65d3ffd92bac8c12c3e564d0de1e858579318d",
+      "size": 432120,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/36_KungFu_P_RTP.bin",
+      "git_blob": "6f58fdcf7f04b0c906d39f906bad2c89d0703c41",
+      "size": 188588,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/38_Lollipop_P_RTP.bin",
+      "git_blob": "9aaa4d7f2871f0494c47af45bc3dff5a53d55eb0",
+      "size": 302503,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/39_MiMix2_P_RTP.bin",
+      "git_blob": "1d09113941d966522d8ec83afbb29d493a9078fc",
+      "size": 767817,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/3_thud_P_RTP.bin",
+      "git_blob": "9d98e3de0f8e5cdafcd6c3f17ed91af7ae535b31",
+      "size": 254,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/40_Mi_P_RTP.bin",
+      "git_blob": "1a70e71c14b2b66a68d082ae15492b0da9cdf2d7",
+      "size": 446131,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/41_MiHouse_P_RTP.bin",
+      "git_blob": "68988a9caa3ad38bf32ab5075f4a8042bf4503f1",
+      "size": 722132,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/42_MiJazz_P_RTP.bin",
+      "git_blob": "c664ce818f1ed05770d1b6eec3238a96a13492a4",
+      "size": 955946,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/43_MiRemix_P_RTP.bin",
+      "git_blob": "370242d652a952e5a1dc9a3720f7204e482c41dc",
+      "size": 467988,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/44_MountainSpring_P_RTP.bin",
+      "git_blob": "73aaa6861af0e506d30ce7c4329ab848abe643a7",
+      "size": 204868,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/45_Orange_P_RTP.bin",
+      "git_blob": "2ebd51360a600b58069b0c0aee95d0a4a746a23e",
+      "size": 232767,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/46_WindChime_P_RTP.bin",
+      "git_blob": "1004ef306215300d38fefe4e0f22172198e0d6f8",
+      "size": 41270,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/47_SpaceAge_P_RTP.bin",
+      "git_blob": "a2c07ecd75d024eed063ee43e9d9d3990ed6b498",
+      "size": 403721,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/48_ToyRobot_P_RTP.bin",
+      "git_blob": "d39653f38e98e30c445970f6e3bf130fc4e0933b",
+      "size": 450780,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/49_Vigor_P_RTP.bin",
+      "git_blob": "ae088e769203314e82da43855ce506f1d6551cf8",
+      "size": 341343,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/4_pop_P_RTP.bin",
+      "git_blob": "6122ab231d9734a3d40ade044f71db8990166a13",
+      "size": 681,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/50_Bottle_P_RTP.bin",
+      "git_blob": "9729c0377129a511181380f0d7b55c95b602e1cf",
+      "size": 23848,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/51_Bubble_P_RTP.bin",
+      "git_blob": "4a2b95d5ec1ff6a857a2b4449a19392027a3ea23",
+      "size": 27851,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/521_AcousticGuitar_P_RTP.bin",
+      "git_blob": "3fb25c2d6b0c10ce731d339dfd6912a5c37fbb9e",
+      "size": 577722,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/52_Bullfrog_P_RTP.bin",
+      "git_blob": "9bb0ca24cffd3950959ec4695816088de877644a",
+      "size": 50295,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/53_Burst_P_RTP.bin",
+      "git_blob": "968de768caed7ecb0ded779824ab20b21b5227bf",
+      "size": 20969,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/54_Chirp_P_RTP.bin",
+      "git_blob": "622b99594a9c47a614fef3973b2edccf3519c117",
+      "size": 38528,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/55_Clank_P_RTP.bin",
+      "git_blob": "918791340925529bb2a0018d820ab4b81ab4b9fc",
+      "size": 5527,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/56_Crystal_P_RTP.bin",
+      "git_blob": "835ea071d628477e8c198d0c7552003ab8049f2d",
+      "size": 18030,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/57_FadeIn_P_RTP.bin",
+      "git_blob": "bd9fa8289a85b0911acd5c16a5e29545c19b9c78",
+      "size": 5151,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/58_FadeOut_P_RTP.bin",
+      "git_blob": "e9bd4daf1127da51e3b9ad06166133d652cf619c",
+      "size": 30232,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/59_Flute_P_RTP.bin",
+      "git_blob": "e176d0c614855905739327ef28bf557ea39502d0",
+      "size": 40024,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/5_heavyClick_P_RTP.bin",
+      "git_blob": "c2985c0b2817618592e0f23312f1624de222c747",
+      "size": 243,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/60_Fresh_P_RTP.bin",
+      "git_blob": "d1352c2a0c29a7c41e0a1da7ae53970eb701cb2d",
+      "size": 9911,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/61_Frog_P_RTP.bin",
+      "git_blob": "a3aabf93f6837264337bbfaa5153cc096d924168",
+      "size": 30870,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/62_Guitar_P_RTP.bin",
+      "git_blob": "edc62940b7654cebf0fdf3c115e78f36b1d0afd4",
+      "size": 123020,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/63_Harp_P_RTP.bin",
+      "git_blob": "2f4a7da7dae8f43977d3f6fbf4329ee25830bbdf",
+      "size": 46324,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/64_IncomingMessage_P_RTP.bin",
+      "git_blob": "08e7bddcb0ca840f5de42dbc023c541223531824",
+      "size": 15106,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/65_MessageSent_P_RTP.bin",
+      "git_blob": "02bbed84f83d73ace8b68033a0f579cc94572650",
+      "size": 9288,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/66_Moment_P_RTP.bin",
+      "git_blob": "9a898ab0f284db891f0a551864ea6a67a1b59bed",
+      "size": 9304,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/67_NotificationXylophone_P_RTP.bin",
+      "git_blob": "4dbd6fcac9c21dbe1607be98aea1781d36b19daf",
+      "size": 9892,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/68_Potion_P_RTP.bin",
+      "git_blob": "b38b3d1512e6a553d71a5f7132be62de04f50da5",
+      "size": 22985,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/69_Radar_P_RTP.bin",
+      "git_blob": "bebdf07184a5989764e26e43e3bfb0721568c850",
+      "size": 18810,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/6_ringTone1_P_RTP.bin",
+      "git_blob": "4f0b33dade8e4db0f2838c596211412d52277a92",
+      "size": 437,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/70_Spring_P_RTP.bin",
+      "git_blob": "f0ce22b93a019066cc627690efd5d85885821518",
+      "size": 24347,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/71_Swoosh_P_RTP.bin",
+      "git_blob": "9d855cdc7fcb6301f0b0f3cac90ab46e612ee112",
+      "size": 21338,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/72_GestureUpSlide_P_RTP.bin",
+      "git_blob": "8c7a43f47b67ca6297bc56acc23ceaa3485fd4e1",
+      "size": 4985,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/73_fodMotionPlanet_P_RTP.bin",
+      "git_blob": "526615ce1cd6513f7c16740f81e6cb7aa0566638",
+      "size": 16210,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/74_ChargeWire_P_RTP.bin",
+      "git_blob": "9d3d51b916e5e048222f619f30cdcc4a54baade3",
+      "size": 16296,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/75_ChargeWireless_P_RTP.bin",
+      "git_blob": "54541d3bf202d62a9b8ade974b54e4dfe12a89ef",
+      "size": 20380,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/76_UnlockFailed_P_RTP.bin",
+      "git_blob": "20c3f93d14f3fa5d0136c9e560ad66817106a9db",
+      "size": 6422,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/77_fodMotion1_P_RTP.bin",
+      "git_blob": "38b286ed10e44b65a59ce4aebccfce795bcff5b3",
+      "size": 7205,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/78_fodMotion2_P_RTP.bin",
+      "git_blob": "e5e9782daa56bb6cddd43220e19690a30f38317c",
+      "size": 27331,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/79_fodMotion3_P_RTP.bin",
+      "git_blob": "c8b8d5b44da78dfc6b3d4775aafe285e95c76aee",
+      "size": 10979,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/7_ringTone2_P_RTP.bin",
+      "git_blob": "fdf236f6fac598f866a7484af647f677865599dd",
+      "size": 169,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/80_fodMotion4_P_RTP.bin",
+      "git_blob": "1f7f48eda5e11cab88f077a08d7e667e6d7ea27d",
+      "size": 16099,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/81_fodMotionAurora_P_RTP.bin",
+      "git_blob": "d569959d0304de9c41364d53e4ec4d5f35653d53",
+      "size": 29413,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/82_FaceIDWrong2_P_RTP.bin",
+      "git_blob": "eb4f4cff541a839816e0fd5adecffe38931f4f89",
+      "size": 6394,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/83_uninstallAnimation_P_RTP.bin",
+      "git_blob": "b7acf4c8e37d9bda60a0f05f78380454d1add7f6",
+      "size": 7388,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/84_uninstallDialog_P_RTP.bin",
+      "git_blob": "ed8b0b0cecff1468a22ec7bd8881c24fe44aeec7",
+      "size": 183,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/85_screenshot_P_RTP.bin",
+      "git_blob": "bc9ad46d10fe2f59753aed95d0071b5b87b8b7ae",
+      "size": 2016,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/86_lockscreenCameraEntry_P_RTP.bin",
+      "git_blob": "1f831edb0eeb7b827ac8b5b9900f4250c1e09d59",
+      "size": 232,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/87_launcherEdit_P_RTP.bin",
+      "git_blob": "4479b59dd56f016a8f1fbcd110d0f342fc7ce6d3",
+      "size": 8166,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/88_launcherIconSelection_P_RTP.bin",
+      "git_blob": "dd267f54218c2d9f35351a9f1b6d8890c543dd80",
+      "size": 366,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/8_ringTone3_P_RTP.bin",
+      "git_blob": "b6d5b5adc4715dbb6c23efd59f28c9753ea36ad4",
+      "size": 217,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/90_taskCleanAll_P_RTP.bin",
+      "git_blob": "572f9195d572f86a3b14295f855f5f42b83f4ecc",
+      "size": 7093,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/91_newIconFolder_P_RTP.bin",
+      "git_blob": "bc6a007a5557e2ddace4ec47b193cf359e553db2",
+      "size": 193,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/92_notificationRemove_P_RTP.bin",
+      "git_blob": "e6e4b58cc2013ea29d2eec61805377b189035917",
+      "size": 234,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/93_notificationCleanall_P_RTP.bin",
+      "git_blob": "572f9195d572f86a3b14295f855f5f42b83f4ecc",
+      "size": 7093,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/96_nfcCard_P_RTP.bin",
+      "git_blob": "43adfbfb4b128083d69ace402a17cc04949afc75",
+      "size": 5971,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/98_nfcCardSlow_P_RTP.bin",
+      "git_blob": "c1a0e97baa6c577e521dd906ff8c36441d984835",
+      "size": 49791,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/99_POCO_P_RTP.bin",
+      "git_blob": "1a153c11ac3404b31fcb45dd16005bac42b85c99",
+      "size": 556359,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/firmware/9_ringTone4_P_RTP.bin",
+      "git_blob": "78fe9411ef92447054bce11af1988f2a28d00ba2",
+      "size": 304,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/odm/lib64/libaachaptics.so",
+      "git_blob": "c53e59475289c07527a854231316e0f8f0134442",
+      "size": 89464,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/vendor/lib64/android.hardware.vibrator-V1-ndk_platform.so",
+      "git_blob": "b6616ecbdfebf86eaa2107b3efd20a05ef796c6f",
+      "size": 80840,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/vendor/lib64/vendor.hardware.vibratorfeature.IVibratorExt-V1-ndk_platform.so",
+      "git_blob": "d05f850979f54ce57431a949dfc51fba982ff799",
+      "size": 42024,
+      "reason": "external prebuilt dependency"
+    }
+  ],
+  "verified_upstream_test_keys": []
+}

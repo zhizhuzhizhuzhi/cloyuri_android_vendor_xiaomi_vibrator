@@ -1,0 +1,78 @@
+soong_namespace {
+}
+
+cc_prebuilt_library_shared {
+    name: "libaachaptics",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["proprietary/odm/lib64/libaachaptics.so"],
+        },
+    },
+    compile_multilib: "64",
+    check_elf_files: false,
+    prefer: true,
+    device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "android.hardware.vibrator-V1-ndk_platform",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["proprietary/vendor/lib64/android.hardware.vibrator-V1-ndk_platform.so"],
+        },
+    },
+    compile_multilib: "64",
+    check_elf_files: false,
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.hardware.vibratorfeature.IVibratorExt-V1-ndk_platform",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["proprietary/vendor/lib64/vendor.hardware.vibratorfeature.IVibratorExt-V1-ndk_platform.so"],
+        },
+    },
+    compile_multilib: "64",
+    check_elf_files: false,
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "vendor.xiaomi.hardware.vibratorfeature.service",
+    owner: "xiaomi",
+    relative_install_path: "hw",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["proprietary/odm/bin/hw/vendor.xiaomi.hardware.vibratorfeature.service"],
+        },
+    },
+    compile_multilib: "64",
+    check_elf_files: false,
+    prefer: true,
+    device_specific: true,
+    init_rc: ["configs/init/vendor.xiaomi.hardware.vibratorfeature.service.rc"],
+    vintf_fragments: ["configs/vintf/vendor.xiaomi.hardware.vibratorfeature.service.xml"],
+    required: [
+        "libaachaptics",
+        "android.hardware.vibrator-V1-ndk_platform",
+        "vendor.hardware.vibratorfeature.IVibratorExt-V1-ndk_platform",
+    ],
+}
